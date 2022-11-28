@@ -6,6 +6,8 @@ Tuesday 2: https://codepen.io/dragonsake/pen/poKoOGZ
 
 Tuesday 3: https://codepen.io/dragonsake/pen/PoaqOdX
 
+***
+
 
 Week 2 31 okt - 4 nov 2022
 
