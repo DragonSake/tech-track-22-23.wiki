@@ -2,7 +2,7 @@
 * [Onderwerp en moodboard]()
 
 ## Oefeningen
-* [Week 1](https://github.com/DragonSake/tech-track-22-23/wiki/Week-1)
+* [Codepen]()
 
 ## Productbiografie
 * []()
