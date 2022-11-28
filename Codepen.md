@@ -25,3 +25,15 @@ Bar chart
 https://codepen.io/dragonsake/pen/mdKOJMj
 
 https://codepen.io/dragonsake/pen/GRGMoZd
+
+***
+
+Donut chart
+
+https://codepen.io/dragonsake/pen/QWxrQQZ
+
+***
+
+Updating bar chart
+
+https://codepen.io/dragonsake/pen/yLEpZyB
