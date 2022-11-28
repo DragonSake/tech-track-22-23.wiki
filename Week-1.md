@@ -1,1 +1,1 @@
-Week 1 24 okt - 28 nov 2022
+Week 1 24 okt - 28 okt 2022
