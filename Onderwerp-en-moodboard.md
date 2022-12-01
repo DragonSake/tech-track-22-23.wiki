@@ -2,6 +2,8 @@ Onderwerp
 
 Ik heb dit onderwerp gekozen, omdat
 
+Dataset: https://gol.gg/teams/team-stats/1438/split-ALL/tournament-World%20Championship%202022/
+
 ***
 Moodboard
 
